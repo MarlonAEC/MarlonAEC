@@ -79,12 +79,13 @@ Plus Expo, SwiftUI, Jetpack Compose, Kotlin Multiplatform, Claude Code, MCP, Sen
 
 <p align="left"> <a href="https://www.linkedin.com/in/marlonaec" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/linkedin.svg" width="32" height="32" alt="LinkedIn" /></a> <a href="https://www.github.com/MarlonAEC" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/github.svg" width="32" height="32" alt="GitHub" /></a> <a href="http://www.instagram.com/marlon_coder" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/instagram.svg" width="32" height="32" alt="Instagram" /></a> <a href="https://www.stackoverflow.com/users/6673107/marlon-alejandro-espinosa-cast" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/socials/stackoverflow.svg" width="32" height="32" alt="Stack Overflow" /></a></p>
 
-### GitHub stats
+### GitHub activity
 
-<a href="https://github.com/MarlonAEC"><img src="https://github-readme-stats.vercel.app/api?username=MarlonAEC&show_icons=true&count_private=true&title_color=0891b2&text_color=ffffff&icon_color=0891b2&bg_color=1c1917&hide_border=true" alt="MarlonAEC's GitHub stats" /></a>
-<a href="https://github.com/MarlonAEC"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=MarlonAEC&langs_count=8&layout=compact&title_color=0891b2&text_color=ffffff&bg_color=1c1917&hide_border=true" alt="Top languages" /></a>
+Most of my work lives in private company and client repositories, so public-only stats undercount it. This card is rebuilt every day from my full contribution calendar, public and private.
 
-<a href="https://github.com/MarlonAEC"><img src="https://github-readme-streak-stats.herokuapp.com/?user=MarlonAEC&stroke=ffffff&background=1c1917&ring=0891b2&fire=0891b2&currStreakNum=ffffff&currStreakLabel=0891b2&sideNums=ffffff&sideLabels=ffffff&dates=ffffff&hide_border=true" alt="GitHub streak" /></a>
+<a href="https://github.com/MarlonAEC"><img src="https://raw.githubusercontent.com/MarlonAEC/MarlonAEC/output/stats.svg" alt="GitHub activity, public and private" /></a>
+
+<img src="https://raw.githubusercontent.com/MarlonAEC/MarlonAEC/output/snake.svg" alt="Contribution graph being eaten by a snake" />
 
 ### Support me
 

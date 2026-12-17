@@ -65,7 +65,7 @@ Outside work, I fold origami. It's the same pleasure as good software: simple ru
 
 - 🖥️ Portfolio: [mae-c.space](https://mae-c.space)
 - 📦 Open source: [data-structures-typescript](https://github.com/MarlonAEC/data-structures-typescript) on [npm](https://www.npmjs.com/package/data-structures-typescript)
-- ✉️ [marlon9402@outlook.com](mailto:marlon9402@outlook.com)
+- ✉️ [maec9402@gmail.com](mailto:maec9402@gmail.com)
 
 ### Tech
 
